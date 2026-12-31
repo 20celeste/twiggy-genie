@@ -2,6 +2,9 @@
 
 Order food from any AI assistant over **remote Streamable HTTP MCP (`/mcp`)** with strict per-user isolation, backend-enforced diet/allergen/closed-restaurant/budget guardrails, prompt-injection defense, and an atomic single-use `confirmation_id` flow.
 
+- **Live Deployment**: https://twiggy-genie-hazel-eta.vercel.app
+- **Remote MCP Endpoint**: `https://twiggy-genie-hazel-eta.vercel.app/mcp`
+- **Eval Token Contract**: `POST https://twiggy-genie-hazel-eta.vercel.app/api/eval/token`
 - **Single deployable URL**: Next.js 15 (App Router, TypeScript) on Vercel + Turso (libSQL).
 - **Local dev database**: Zero-config `file:./local/twiggy.db` via Drizzle ORM + `@libsql/client`.
 - **LLM provider**: Provider-agnostic adapter defaulting to Google Gemini (`GEMINI_API_KEY` via `@google/genai`), swappable to OpenAI-compatible or Anthropic via `.env`.
